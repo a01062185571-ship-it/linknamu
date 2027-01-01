@@ -1,7 +1,8 @@
 const profileLinks = [
-  { title: "Instagram", href: "https://www.instagram.com/" },
-  { title: "YouTube", href: "https://www.youtube.com/" },
-  { title: "GitHub", href: "https://github.com/" },
+  { title: "세운모임", href: "https://www.세운모임.kr" },
+  { title: "나의 홈", href: "https://miracle-317.netlify.app/" },
+  { title: "남양주글로벌센터", href: "https://jolly-taffy-60541e.netlify.app/" },
+  { title: "크메르 탐험단", href: "https://poetic-profiterole-4aad0b.netlify.app/" },
 ];
 
 function DummyProfilePhoto() {
@@ -45,7 +46,7 @@ export default function Home() {
       <section className="profile-card" aria-labelledby="profile-name">
         <DummyProfilePhoto />
         <h1 className="profile-name" id="profile-name">
-          신미라
+          미라클
         </h1>
         <p className="profile-bio">세계 최강 바이브코더</p>
 
